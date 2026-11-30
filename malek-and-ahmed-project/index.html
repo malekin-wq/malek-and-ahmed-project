@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Style Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+      <a class="brand" href="./index.html"><span class="brand-mark">⌂</span><span>The Style <b>Lab</b></span></a>
+      <nav class="main-nav" aria-label="Main navigation"><a class="nav-link active" href="./index.html">Home</a><a class="nav-link " href="./shop.html">Shop</a><a class="nav-link " href="./my-outfit.html">My Outfit</a><a class="nav-link " href="./cart.html">Cart</a></nav>
+      <form class="header-search" action="./shop.html">
+        <span aria-hidden="true">⌕</span><input type="search" name="q" placeholder="Search clothing...">
+      </form>
+    </header>
+
+  <main id="main" class="home">
+
+    <!-- 1. Hero -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">THE STYLE LAB · YOUR OUTFIT, YOUR WAY</p>
+        <h1>Build Your <em>Perfect Outfit</em></h1>
+        <p class="hero-lede">Choose a shirt, discover matching pants and shoes, customize colours and sizes, and put together a look that feels like you.</p>
+        <div class="actions">
+          <a class="btn" href="./builder.html">Start Building <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="./shop.html">Explore the Collection</a>
+        </div>
+        <dl class="stats">
+          <div><dt>Pieces</dt><dd>15</dd></div>
+          <div><dt>Colours</dt><dd>45</dd></div>
+          <div><dt>Styles</dt><dd>5</dd></div>
+        </dl>
+      </div>
+      <div class="hero-stage" aria-hidden="true">
+        <div class="board hero-board">
+          <img src="https://images.pexels.com/photos/18186106/pexels-photo-18186106.jpeg?cs=srgb&dl=pexels-dayong-tien-681073045-18186106.jpg&fm=jpg" alt="">
+          <img src="https://images.msha.ke/6d77d9d8-fbea-423a-b3a0-af72c62c1e44?auto=format%2Ccompress&cs=tinysrgb&q=30&w=828" alt="">
+          <img src="https://images.pexels.com/photos/1461048/pexels-photo-1461048.jpeg?cs=srgb&dl=pexels-craytive-1461048.jpg&fm=jpg" alt="">
+        </div>
+        <span class="tag tag-1">Tops</span>
+        <span class="tag tag-2">Pants</span>
+        <span class="tag tag-3">Shoes</span>
+      </div>
+    </section>
+
+    <!-- 2. Shop by category -->
+    <section class="section wrap" aria-labelledby="cat-title">
+      <div class="section-head">
+        <p class="eyebrow">Shop by category</p>
+        <h2 id="cat-title">Start with the piece you need</h2>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-card" data-tone="blue" href="./shirts.html">
+          <span class="cat-label">Shirts<small>5 styles · 3 colours each</small></span>
+          <img src="https://images.pexels.com/photos/18186106/pexels-photo-18186106.jpeg?cs=srgb&dl=pexels-dayong-tien-681073045-18186106.jpg&fm=jpg" alt="">
+          <span class="cat-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="cat-card" data-tone="sand" href="./pants.html">
+          <span class="cat-label">Pants<small>5 styles · 3 colours each</small></span>
+          <img src="https://images.msha.ke/6d77d9d8-fbea-423a-b3a0-af72c62c1e44?auto=format%2Ccompress&cs=tinysrgb&q=30&w=828" alt="">
+          <span class="cat-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="cat-card" data-tone="sage" href="./shoes.html">
+          <span class="cat-label">Shoes<small>5 styles · 3 colours each</small></span>
+          <img src="https://images.pexels.com/photos/1461048/pexels-photo-1461048.jpeg?cs=srgb&dl=pexels-craytive-1461048.jpg&fm=jpg" alt="">
+          <span class="cat-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="cat-card" data-tone="lavender" href="./accessories.html">
+          <span class="cat-label">Accessories<small>Complete your look</small></span>
+          <img src="https://images.pexels.com/photos/1124465/pexels-photo-1124465.jpeg?auto=compress&cs=tinysrgb&w=900" alt="">
+          <span class="cat-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="outfit-check wrap" aria-label="Outfit Check Browser">
+      <div class="outfit-check-icon" aria-hidden="true">♧</div>
+      <div class="outfit-check-copy">
+        <h2>Outfit Check Browser</h2>
+        <p>Mix, match, and check how your outfit looks before you add it to your cart.</p>
+      </div>
+      <a class="btn" href="./outfit-check.html">Try Outfit Check <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- 3. Ready-made looks (looks.js fills #looks) -->
+    <section class="section wrap" aria-labelledby="looks-title">
+      <div class="section-head">
+        <p class="eyebrow">Ready-made looks</p>
+        <h2 id="looks-title">Try a full look, then make it yours</h2>
+        <p class="lede">Open any look in the builder and swap the pieces or colours you want.</p>
+      </div>
+      <div class="feature-grid">
+      <a class="feature-look" href="./builder.html"><img src="https://images.pexels.com/photos/18186106/pexels-photo-18186106.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Casual top"><span><b>Everyday Casual</b><small>Clean basics · Start this look →</small></span></a>
+      <a class="feature-look" href="./builder.html"><img src="https://images.msha.ke/6d77d9d8-fbea-423a-b3a0-af72c62c1e44?auto=format%2Ccompress&cs=tinysrgb&q=70&w=900" alt="Neutral trousers"><span><b>Streetwear Edit</b><small>Relaxed fit · Start this look →</small></span></a>
+      <a class="feature-look" href="./builder.html"><img src="https://images.pexels.com/photos/1461048/pexels-photo-1461048.jpeg?auto=compress&cs=tinysrgb&w=900" alt="White sneakers"><span><b>Weekend Essentials</b><small>Simple and comfortable · Start this look →</small></span></a>
+    </div>
+    </section>
+
+    <!-- 4. Browse the collection (home.js fills #tabs and #grid) -->
+    <section id="browse" class="section browse wrap" aria-labelledby="browse-title">
+      <div class="browse-head">
+        <div class="section-head">
+          <p class="eyebrow">The collection</p>
+          <h2 id="browse-title">Browse everything</h2>
+        </div>
+        <div class="browse-intro"><p>Explore the latest pieces across all categories.</p><a class="btn" href="./shop.html">View the Collection →</a></div>
+      </div>
+    </section>
+
+    <!-- 5. How it works -->
+    <section class="band band-dark" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Three steps from browsing to your final look</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <h3>Browse</h3>
+            <p>Filter by shirts, pants or shoes, search by name or colour, and open any piece to pick its size and colour.</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3>Build</h3>
+            <p>Drop pieces into the outfit builder, replace what you do not love and see the whole fit on one board.</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3>Like</h3>
+            <p>Add the outfit to your bag, review it and tell us if you like it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Closing call to action -->
+    <section class="band band-accent" aria-labelledby="cta-title">
+      <div class="wrap cta">
+        <h2 id="cta-title">Ready to build your fit?</h2>
+        <a class="btn btn-light" href="./builder.html">Open the builder</a>
+      </div>
+    </section>
+  </main><footer class="site-footer"><a href="./index.html">The Style Lab</a><span>YOUR OUTFIT, YOUR WAY</span></footer>
+</body>
+</html>
